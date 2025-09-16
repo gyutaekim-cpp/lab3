@@ -1,21 +1,5 @@
 #include <iostream>
-
-class Wrapper {
-public:
-    int numbers[4] = {10, 20, 30, 40};
-    int jocker = 9999;
-};
-
-// Debug the 'average' function
-double average(Wrapper w) {
-    int sum = 0;
-    int number;
-    for (int i = 0; i <= 4; i++) {
-        number = w.numbers[i];
-        sum += number;
-    }
-    return (double)sum / 4;
-}
+#include "average.h"
 
 int main() {
     Wrapper w;
